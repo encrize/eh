@@ -8,4 +8,9 @@ Add this dir to PATH
 eh "url" "output_folder" -c 
 ```
 
+for example:
+```
+eh --% "https://safebooru.org/index.php?page=post&s=list&tags=yamada_ryo+solo" "C:\Users\User\Downloads\YamadaRyo" -c
+```
+
 -c means compress, it will save your photos in .webp with 80% quality
